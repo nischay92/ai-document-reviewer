@@ -1,0 +1,12 @@
+Sample Services Agreement
+
+This agreement is between Acme LLC and Example Customer. Acme LLC will provide document review workflow consulting services for a monthly fee of $2,000.
+
+The agreement begins on January 1, 2026 and renews monthly unless either party gives 30 days written notice.
+
+Either party may terminate for material breach if the breach is not cured within 15 days after written notice.
+
+Confidential information must be protected using reasonable safeguards and may not be disclosed to third parties except as required to perform the services.
+
+This sample is provided only for local testing.
+
