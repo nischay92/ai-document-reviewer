@@ -9,6 +9,17 @@ AI Document Reviewer is a full-stack MVP for authenticated document upload, pars
 - RAG service: Python, FastAPI, Gemini, Firestore vector storage/search, PDF/DOCX/TXT parsing
 - Auth/storage/database: Firebase Auth, Firebase Storage, Firestore
 
+## 🌐 Live Application
+
+### Frontend (Firebase Hosting)
+https://ai-document-reviewer.web.app
+
+### Node.js Backend (Cloud Run)
+https://backend-node-576335089973.us-central1.run.app
+
+### FastAPI RAG Service (Cloud Run)
+https://rag-service-576335089973.us-central1.run.app
+
 ## Project Structure
 
 ```text
