@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+*firebase-adminsdk*.json
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# RAG data
+chroma_db/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
